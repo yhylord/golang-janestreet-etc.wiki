@@ -12,19 +12,20 @@ Please add more links to this when you find anything useful! Each link should ha
 * Programming
   * Set up Amazon EC2 Ubuntu
   * Git deployment workflow: Set up aliases for productivity!!
-  * Rate limit TCP requests, otherwise "broken pipe"
+  * Rate limit TCP requests, otherwise "broken pipe" (sleep 0.01s)
   * Global variables are dangerous!
     * How to share counter safely across functions?
 * Finance
   * "Penny-pinching" (scalping): Fair value $1000, bid $999, ask $1001 (see also ouwang's post)
-  * Liquidity premium:❓Something to do with illiquid ADR
+  * Liquidity premium:❓Something to do with illiquid [ADR](https://www.investopedia.com/terms/a/adr.asp)
   * Distinguish between orders and **executed** orders when estimating margins
   * Use liquid ADR's trade price to estimate illiquid ADR
   * Hedging❓"every time we made a [liquid ADR] trade we then converted back to the illiquid ADR"
     * How is this hedging?
+    * converted back might mean : "To do a conversion, the trader buys the underlying stock and offset it with an equivalent [synthetic short stock](https://www.theoptionsguide.com/synthetic-short-stock.aspx) (long put + short call) position"
   * Beware of the conversion fee! Seems like it's an one-off cost.
     * "Because of the conversion fee, we ... only convert ... when we had either bought or sold 10 units of the liquid ADR"
-  * ETF = bonds + 3 kinds of stocks, arbitrage when ETF much +/- underlying securities
+  * [ETF](https://www.investopedia.com/terms/e/etf.asp) = bonds + 3 kinds of stocks, arbitrage when ETF much +/- underlying securities
   * Volatility in ETF price movement requires higher margin
 
 [Charlie You (2017 3rd/15th place)](https://charlieyou.me/js-etc-2017/)
