@@ -48,6 +48,7 @@ Please add more links to this when you find anything useful! Each link should ha
   * Stock and ADR pair trading: ❌ Not much profit
   * Mean reversion: ❌ price was stochastic and unpredictable with mean reversion
   * Fair value prediction:❓Used Exponential Moving Average to predict stock price, "finicky"
+  * Attribute advantage to **early foot in the market** and randomness
 * **The #1 team's strategies**: 100,000+ pts when #2 was 30,000
   * Stock and ADR pair trading: Weight liquid price higher, better results
   * 💹 **ETF arbitrage**: 5:1 hedged, adjusted frequency by varying margin
