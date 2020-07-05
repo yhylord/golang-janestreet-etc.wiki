@@ -68,3 +68,6 @@ Please add more links to this when you find anything useful! Each link should ha
     * Speed is everything in high-frequency trading.
   * Limit # of active orders to 2. Kill orders based on outdated info.
   * Keep track of portfolio that leads to❓"optimizations based on the holding limits"
+
+# References
+* https://www.linode.com/docs/development/go/developing-udp-and-tcp-clients-and-servers-in-go/#create-a-tcp-client-and-server
