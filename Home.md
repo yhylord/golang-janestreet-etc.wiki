@@ -69,5 +69,14 @@ Please add more links to this when you find anything useful! Each link should ha
   * Limit # of active orders to 2. Kill orders based on outdated info.
   * Keep track of portfolio that leads to❓"optimizations based on the holding limits"
 
+[Ou Wang (2017 6th)](http://ouwang.me/2018/11/26/A-Review-Jane-Street-Electronic-Trading-Challenge/)
+
+* Competition structure
+  * For the 1st hour, money is worth more points than later.
+  * Double-bonus for money for another 2h in "late afternoon."
+  * *Implies that total amount of money is not that important in other hours*
+* Programming
+  * Plain text / JSON TCP port
+
 # References
-* https://www.linode.com/docs/development/go/developing-udp-and-tcp-clients-and-servers-in-go/#create-a-tcp-client-and-server
+* [Linode TCP tutorial](https://www.linode.com/docs/development/go/developing-udp-and-tcp-clients-and-servers-in-go/#create-a-tcp-client-and-server)
