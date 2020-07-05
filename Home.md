@@ -4,6 +4,9 @@ Please add more links to this when you find anything useful! Each link should ha
 
 # Topics to 🍐
 
+* TCP
+  * Side note: How does read string actually work?
+  * Find JSON client/server
 * Concurrency in Go
   * Can we parallelize calculations?
 * Stream and visualize order book data
