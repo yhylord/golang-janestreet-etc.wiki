@@ -2,6 +2,14 @@
 
 Please add more links to this when you find anything useful! Each link should have an 1-minute summary 
 
+# Topics to 🍐
+
+* Concurrency in Go
+  * Can we parallelize calculations?
+* Stream and visualize order book data
+  * Visualize bid/ask spread
+  * Auto adjust margin threshold?
+
 # Blog Posts
 
 > ❓ represents things I didn't understand
