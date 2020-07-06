@@ -78,3 +78,4 @@ Please add more links to this when you find anything useful! Each link should ha
   * *Implies that total amount of money is not that important in other hours*
 * Programming
   * Plain text / JSON TCP port
+  * Make sure it is easy to switch code between competition and test environments
