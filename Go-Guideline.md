@@ -1,3 +1,4 @@
+* Useful guide on JSON with custom type: https://blog.gopheracademy.com/advent-2016/advanced-encoding-decoding/
 * Use `log` for pretty printing: https://golang.org/pkg/log
 > while flags Ldate | Ltime | Lmicroseconds | Llongfile produce,
 > ```
