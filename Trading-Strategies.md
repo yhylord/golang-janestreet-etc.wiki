@@ -7,7 +7,11 @@ See “Groups" and "Previous Years' Projects" on https://web.stanford.edu/class/
 * ML&DS can actually help us in this!
 * 5 strategies, the relevant ones are:
   * Order book pressure
+    * signaling mechanism
+    * execution based on signals
   * Intelligent market making
+    * intense risk adversity 
+    * Implementation
 * Other strategies look less promising since our market has no history and is consisted mostly of bots
 
 # Other notes
