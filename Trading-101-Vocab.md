@@ -11,5 +11,13 @@
 
 # Strategies
 * Arbitrage
+
+  * ❓probably not useful since we have only one market (right?)
+
 * Pair trading
+
+  * based on substitute/complementary goods to make decisions 
+
 * Hedging
+
+  
