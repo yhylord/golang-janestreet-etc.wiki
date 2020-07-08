@@ -1,8 +1,10 @@
 See “Groups" and "Previous Years' Projects" on https://web.stanford.edu/class/msande448/ for more papers.
 
 * Look for market making, microstructure/order book-related things, and arbitrage
+<<<<<<< HEAD
 * Anomalies Strategy
   * ❓implementation of factors
+* But honestly, the paper below is by far the most useful.
 
 [Survey of HFT Strategies (Stanford Algo Trading Class Paper)](http://stanford.edu/class/msande448/2016/final/group5.pdf)
 
