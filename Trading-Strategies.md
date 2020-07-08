@@ -35,7 +35,7 @@ See “Groups" and "Previous Years' Projects" on https://web.stanford.edu/class/
   - Orders guarantee that are filled at or better than a specific price level
   - **Not** gauaranteed that they **will** be filled
   - downside: might miss opportunities in fast moving market conditions
-  - good side: can be used in conjunction with stop orders to prevent large downside losses
+  - upside: can be used in conjunction with stop orders to prevent large downside losses
 
 * "Pinging", or putting orders in the bid-ask spread just to cancel them, are used to assess the "dark poportunitiesol" of orders IRL.
   * Dark pool probably doesn't exist in ETC.
