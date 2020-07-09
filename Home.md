@@ -32,7 +32,7 @@ Please add more links to this when you find anything useful! Each link should ha
 * Finance
   * "Penny-pinching" (scalping): Fair value $1000, bid $999, ask $1001 (see also ouwang's post)
   * Liquidity premium:❓Something to do with illiquid ADR
-  * Distinguish between orders and **executed** orders when estimating margins
+  * Analyze last 200 **executed** orders, not all orders, to decide margin
   * Use liquid ADR's trade price to estimate illiquid ADR
   * Hedging❓"every time we made a [liquid ADR] trade we then converted back to the illiquid ADR"
     * How is this hedging?
