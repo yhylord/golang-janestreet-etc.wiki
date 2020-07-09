@@ -16,6 +16,12 @@ See “Groups" and "Previous Years' Projects" on https://web.stanford.edu/class/
     * intense risk adversity 
     * Implementation
 * Other strategies look less promising since our market has no history and is consisted mostly of bots
+* Order book pressure
+  * If bid volume > ask volume, price up, vice versa
+  * ML worse than 简单粗暴公式
+    $I_t = \frac{Q_B - Q_A}{Q_B + Q_A}$
+  * Need to decide \# of snapshots (fixed to 3 in paper), vary $t$, also set different weights as bids and asks diverge from market price
+* Intelligent market making
 
 # Other notes
 
